@@ -1,0 +1,45 @@
+query getAllRecurrentSubscriptionsByStaff( $userId: String!) {
+	getAllRecurrentSubscriptionsByStaff (userId: $userId)	{
+		id
+		createdAt
+		updatedAt
+		userId
+		subCategory {
+			name
+			label
+		}
+		state
+		optimizationState
+		active
+		ideelManaged
+		addedBy
+		addedByUserId
+		partnerLabel
+		potentialSaving
+		partner {
+			id
+			name
+			label
+			categoryId
+			mainColor
+			imageSource
+		}
+		actions {
+			partnerAddress{
+				name
+				postalCode
+				city
+				addressLine1
+				addressLine2
+			}
+		}
+		partnerContact {
+			emails
+			phones
+		}
+		price
+		withCommitment
+		periodicity
+		nextPaymentDate
+	}
+}

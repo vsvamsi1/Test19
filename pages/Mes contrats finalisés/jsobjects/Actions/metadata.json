@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "65a6ac3f671c3345d0868803_099372a9-3645-432b-a89e-6c74a0dc819c",
+  "id": "Mes contrats finalisés_Actions",
+  "unpublishedCollection": {
+    "name": "Actions",
+    "pageId": "Mes contrats finalisés",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "searchLoading",
+        "value": "false"
+      },
+      {
+        "name": "searchHasResult",
+        "value": "false"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "backgroundColor": "#FFFFFF",
+  "borderColor": "#d9ebff",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": "1",
+  "bottomRow": 25,
+  "boxShadow": "none",
+  "defaultModel": "{\n \"step\": {{Mapping_states.state_clientStatus[findUserByEmail.data.data.findUserByEmail.clientStatus]}}, \n \"leadCount\": {{findUserByEmail.data.data.findUserByEmail.procedureCounts.opportunityCount}},\n \"compteCount\": {{findUserByEmail.data.data.findUserByEmail.procedureCounts.procedureCount}},\n \"clientCount\": {{findUserByEmail.data.data.findUserByEmail.procedureCounts.contractCount}}\n \n}",
+  "dynamicBindingPathList": [
+    {
+      "key": "theme"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "defaultModel"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicTriggerPathList": [
+    {
+      "key": "onResetClick"
+    }
+  ],
+  "events": [
+    "onResetClick"
+  ],
+  "isCanvas": false,
+  "isLoading": false,
+  "isSearchWildcard": true,
+  "isVisible": true,
+  "key": "rn696cly3o",
+  "leftColumn": 11,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "mobileBottomRow": 37,
+  "mobileLeftColumn": 1,
+  "mobileRightColumn": 24,
+  "mobileTopRow": 7,
+  "needsErrorInfo": false,
+  "onResetClick": "{{showAlert('Successfully reset!!', '');}}",
+  "parentColumnSpace": 12.341796875,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 54,
+  "srcDoc": {
+    "css": "",
+    "html": "<!-- no need to write html, head, body tags, it is handled by the widget -->\n<div id=\"root\"></div>\n",
+    "js": "import React from \"https://esm.sh/react@18.2.0\";\nimport ReactDOM from \"https://esm.sh/react-dom@18.2.0\";\nconst BusinessStepper = () => {\n  const model = appsmith.model || {};\n  const currentStep = model.step;\n  const leadCount = model.leadCount || 0;\n  const compteCount = model.compteCount || 0;\n  const clientCount = model.clientCount || 0;\n  const steps = [{\n    id: 1,\n    title: 'Lead',\n    subtitle: `${leadCount} Opportunité${leadCount > 1 ? 's' : ''}`,\n    active: leadCount > 0 || compteCount > 0 || clientCount > 0\n  }, {\n    id: 2,\n    title: 'Compte',\n    subtitle: `${compteCount} Démarche${compteCount > 1 ? 's' : ''}`,\n    active: currentStep >= 2 || compteCount > 0\n  }, {\n    id: 3,\n    title: 'Client',\n    subtitle: `${clientCount} Contrat${clientCount > 1 ? 's' : ''}`,\n    active: currentStep >= 3 || clientCount > 0\n  }];\n  return /*#__PURE__*/React.createElement(\"div\", {\n    style: {\n      display: 'flex',\n      alignItems: 'center',\n      justifyContent: 'center',\n      padding: '24px',\n      fontFamily: 'system-ui, -apple-system, sans-serif'\n    }\n  }, /*#__PURE__*/React.createElement(\"div\", {\n    style: {\n      display: 'flex',\n      alignItems: 'center'\n    }\n  }, steps.map((step, index) => /*#__PURE__*/React.createElement(\"div\", {\n    key: step.id,\n    style: {\n      display: 'flex',\n      alignItems: 'center'\n    }\n  }, /*#__PURE__*/React.createElement(\"div\", {\n    style: {\n      position: 'relative',\n      padding: '16px 24px',\n      borderRadius: '12px',\n      border: step.active ? '7px solid #4B9F7B' : '7px solid #d1d5db',\n      minWidth: '140px',\n      textAlign: 'center',\n      backgroundColor: 'transparent',\n      color: step.active ? '#3B816C' : '#6b7280'\n    }\n  }, /*#__PURE__*/React.createElement(\"div\", {\n    style: {\n      fontWeight: '600',\n      fontSize: '18px',\n      marginBottom: '4px'\n    }\n  }, step.title), /*#__PURE__*/React.createElement(\"div\", {\n    style: {\n      fontSize: '14px',\n      color: step.active ? '#4B9F7B' : '#9ca3af'\n    }\n  }, step.subtitle)), index < steps.length - 1 && /*#__PURE__*/React.createElement(\"div\", {\n    style: {\n      height: '25px',\n      width: '64px',\n      backgroundColor: step.active ? '#5CBF86' : '#d1d5db',\n      margin: '0'\n    }\n  })))));\n};\nfunction App() {\n  return /*#__PURE__*/React.createElement(BusinessStepper, null);\n}\nfunction renderApp() {\n  ReactDOM.render(/*#__PURE__*/React.createElement(App, null), document.getElementById(\"root\"));\n}\nappsmith.onReady(() => renderApp());\nappsmith.onModelChange(newModel => renderApp());"
+  },
+  "theme": "{{appsmith.theme}}",
+  "topRow": 10,
+  "type": "CUSTOM_WIDGET",
+  "uncompiledSrcDoc": {
+    "css": "",
+    "html": "<!-- no need to write html, head, body tags, it is handled by the widget -->\n<div id=\"root\"></div>\n",
+    "js": "import React from \"https://esm.sh/react@18.2.0\";\nimport ReactDOM from \"https://esm.sh/react-dom@18.2.0\";\n\nconst BusinessStepper = () => {\n  const model = appsmith.model || {};\n  \n  const currentStep = model.step;\n  const leadCount = model.leadCount || 0;\n  const compteCount = model.compteCount || 0;\n  const clientCount = model.clientCount || 0;\n\n  const steps = [\n    {\n      id: 1,\n      title: 'Lead',\n      subtitle: `${leadCount} Opportunité${leadCount > 1 ? 's' : ''}`,\n      active: leadCount > 0 || compteCount > 0 || clientCount > 0\n    },\n    {\n      id: 2,\n      title: 'Compte',\n      subtitle: `${compteCount} Démarche${compteCount > 1 ? 's' : ''}`,\n      active: currentStep >= 2 || compteCount > 0\n    },\n    {\n      id: 3,\n      title: 'Client',\n      subtitle: `${clientCount} Contrat${clientCount > 1 ? 's' : ''}`,\n      active: currentStep >= 3 || clientCount > 0\n    }\n  ];\n\n  return (\n    <div style={{ \n      display: 'flex', \n      alignItems: 'center', \n      justifyContent: 'center', \n      padding: '24px',\n      fontFamily: 'system-ui, -apple-system, sans-serif'\n    }}>\n      <div style={{ display: 'flex', alignItems: 'center' }}>\n        {steps.map((step, index) => (\n          <div key={step.id} style={{ display: 'flex', alignItems: 'center' }}>\n            {/* Step Box */}\n            <div \n              style={{\n                position: 'relative',\n                padding: '16px 24px',\n                borderRadius: '12px',\n                border: step.active ? '7px solid #4B9F7B' : '7px solid #d1d5db',\n                minWidth: '140px',\n                textAlign: 'center',\n                backgroundColor: 'transparent',\n                color: step.active ? '#3B816C' : '#6b7280'\n              }}\n            >\n              <div style={{ \n                fontWeight: '600', \n                fontSize: '18px',\n                marginBottom: '4px'\n              }}>\n                {step.title}\n              </div>\n              <div style={{ \n                fontSize: '14px',\n                color: step.active ? '#4B9F7B' : '#9ca3af'\n              }}>\n                {step.subtitle}\n              </div>\n            </div>\n            \n            {/* Connector Line */}\n            {index < steps.length - 1 && (\n              <div \n                style={{\n                  height: '25px',\n                  width: '64px',\n                  backgroundColor: step.active ? '#5CBF86' : '#d1d5db',\n                  margin: '0'\n                }}\n              />\n            )}\n          </div>\n        ))}\n      </div>\n    </div>\n  );\n};\n\nfunction App() {\n  return <BusinessStepper />;\n}\n\nfunction renderApp() {\n\tReactDOM.render(<App />, document.getElementById(\"root\"));\n}\n\nappsmith.onReady(() => renderApp());\nappsmith.onModelChange((newModel) => renderApp());"
+  },
+  "version": 1,
+  "widgetId": "qnj8w298l1",
+  "widgetName": "Custom1"
+}

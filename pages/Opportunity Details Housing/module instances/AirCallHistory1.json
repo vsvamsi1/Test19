@@ -1,0 +1,25 @@
+{
+  "gitSyncId": "67daf58d0ca7fb78d41c818a_5e1e0a88-5c8f-4404-a817-8bd9cf18bc20",
+  "id": "Opportunity Details Housing_AirCallHistory1",
+  "moduleUUID": "5e6b8c9f-a94b-4f82-ac55-4f2f217591db",
+  "packageUUID": "6be69ef9-1909-45ad-b8c8-3990e984030e",
+  "type": "UI_MODULE",
+  "unpublishedModuleInstance": {
+    "contextType": "PAGE",
+    "inputs": {
+      "phoneNumber": ""
+    },
+    "moduleInputs": {
+      "zdyvcgdzyo": {
+        "controlType": "INPUT_TEXT",
+        "defaultValue": "",
+        "id": "zdyvcgdzyo",
+        "label": "phoneNumber",
+        "propertyName": "inputs.phoneNumber"
+      }
+    },
+    "name": "AirCallHistory1",
+    "pageId": "Opportunity Details Housing",
+    "widgetId": "6jxk4fi7xh"
+  }
+}

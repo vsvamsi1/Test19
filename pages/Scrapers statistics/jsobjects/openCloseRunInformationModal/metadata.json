@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "681b2c8c109b742e1edb8975_2e082367-9a30-4aa1-a84c-b384ce47050a",
+  "id": "Scrapers statistics_openCloseRunInformationModal",
+  "unpublishedCollection": {
+    "name": "openCloseRunInformationModal",
+    "pageId": "Scrapers statistics",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "wasOpenFromModal",
+        "value": "false"
+      },
+      {
+        "name": "id",
+        "value": "null"
+      }
+    ]
+  }
+}

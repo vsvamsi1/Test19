@@ -1,0 +1,69 @@
+{
+  "backgroundColor": "#FFFFFF",
+  "borderColor": "#E0DEDE",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": "1",
+  "bottomRow": 52,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "defaultModel": "{{GetPotentialOfferById.data.data.getPotentialOfferById.offerRun.data}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "theme"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    },
+    {
+      "key": "defaultModel"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicTriggerPathList": [
+    {
+      "key": "onResetClick"
+    }
+  ],
+  "events": [
+    "onResetClick"
+  ],
+  "isCanvas": false,
+  "isLoading": false,
+  "isSearchWildcard": true,
+  "isVisible": true,
+  "key": "5jdzzup0e3",
+  "leftColumn": 0,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "mobileBottomRow": 35,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 22,
+  "mobileTopRow": 5,
+  "needsErrorInfo": false,
+  "onResetClick": "{{showAlert('Successfully reset!!', '');}}",
+  "originalBottomRow": 25,
+  "originalTopRow": 8,
+  "parentColumnSpace": 13.6533203125,
+  "parentId": "41w5rq2o3s",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 34,
+  "srcDoc": {
+    "css": ".app {\n  height: 100%;\n  width: 100%;\n  justify-content: center;\n  font-family: system-ui;\n  background: #fff;\n}\n\n.json-widget {\n  display: flex;\n  align-items: flex-start;\n  gap: 10px;\n  width: 100%;\n  max-height: 100%;\n}\n\n.json-content {\n  flex: 1;\n  background-color: #f5f5f5;\n  padding: 10px;\n  border-radius: 4px;\n  overflow-y: auto;\n  overflow-x: hidden;\n  max-height: calc(100% - 20px);\n}\n\n.json-content pre {\n  margin: 0;\n  white-space: pre-wrap;\n  word-break: break-all;\n}\n\n.copy-button {\n  min-width: 80px;\n  height: 36px;\n  padding: 0 16px;\n  border-radius: 4px;\n  border: none;\n  cursor: pointer;\n  transition: opacity 0.2s;\n}\n\n.copy-button:hover {\n  opacity: 0.8;\n}",
+    "html": "<!-- no need to write html, head, body tags, it is handled by the widget -->\n<div id=\"root\"></div>\n",
+    "js": "import React, { useState } from \"https://esm.sh/react@18.2.0\";\nimport ReactDOM from \"https://esm.sh/react-dom@18.2.0\";\nfunction JsonDisplayWidget({\n  jsonText\n}) {\n  const [copied, setCopied] = useState(false);\n  const handleCopy = () => {\n    const textArea = document.createElement(\"textarea\");\n    textArea.value = jsonText;\n    textArea.style.position = \"fixed\";\n    textArea.style.top = 0;\n    textArea.style.left = 0;\n    textArea.style.opacity = 0;\n    document.body.appendChild(textArea);\n    textArea.focus();\n    textArea.select();\n    try {\n      const successful = document.execCommand('copy');\n      if (successful) {\n        setCopied(true);\n        setTimeout(() => setCopied(false), 2000);\n      }\n    } catch (err) {\n      console.error('Erreur lors de la tentative de copie', err);\n    }\n    document.body.removeChild(textArea);\n  };\n  return /*#__PURE__*/React.createElement(\"div\", {\n    className: \"json-widget\"\n  }, /*#__PURE__*/React.createElement(\"div\", {\n    className: \"json-content\"\n  }, /*#__PURE__*/React.createElement(\"pre\", null, jsonText)), /*#__PURE__*/React.createElement(\"button\", {\n    className: \"copy-button primary\",\n    onClick: handleCopy\n  }, copied ? \"Copié !\" : \"Copier\"));\n}\nfunction App() {\n  const sampleJson = JSON.stringify(appsmith.model, null, 2);\n  return /*#__PURE__*/React.createElement(\"div\", {\n    className: \"app\"\n  }, /*#__PURE__*/React.createElement(JsonDisplayWidget, {\n    jsonText: sampleJson\n  }));\n}\nappsmith.onReady(() => {\n  ReactDOM.render(/*#__PURE__*/React.createElement(App, null), document.getElementById(\"root\"));\n});"
+  },
+  "theme": "{{appsmith.theme}}",
+  "topRow": 35,
+  "type": "CUSTOM_WIDGET",
+  "uncompiledSrcDoc": {
+    "css": ".app {\n  height: 100%;\n  width: 100%;\n  justify-content: center;\n  font-family: system-ui;\n  background: #fff;\n}\n\n.json-widget {\n  display: flex;\n  align-items: flex-start;\n  gap: 10px;\n  width: 100%;\n  max-height: 100%;\n}\n\n.json-content {\n  flex: 1;\n  background-color: #f5f5f5;\n  padding: 10px;\n  border-radius: 4px;\n  overflow-y: auto;\n  overflow-x: hidden;\n  max-height: calc(100% - 20px);\n}\n\n.json-content pre {\n  margin: 0;\n  white-space: pre-wrap;\n  word-break: break-all;\n}\n\n.copy-button {\n  min-width: 80px;\n  height: 36px;\n  padding: 0 16px;\n  border-radius: 4px;\n  border: none;\n  cursor: pointer;\n  transition: opacity 0.2s;\n}\n\n.copy-button:hover {\n  opacity: 0.8;\n}",
+    "html": "<!-- no need to write html, head, body tags, it is handled by the widget -->\n<div id=\"root\"></div>\n",
+    "js": "import React, { useState } from \"https://esm.sh/react@18.2.0\";\nimport ReactDOM from \"https://esm.sh/react-dom@18.2.0\";\n\nfunction JsonDisplayWidget({ jsonText }) {\n  const [copied, setCopied] = useState(false);\n\n  const handleCopy = () => {\n    const textArea = document.createElement(\"textarea\");\n    textArea.value = jsonText;\n\n    textArea.style.position = \"fixed\";\n    textArea.style.top = 0;\n    textArea.style.left = 0;\n\n    textArea.style.opacity = 0;\n\n    document.body.appendChild(textArea);\n    textArea.focus();\n    textArea.select();\n\n    try {\n      const successful = document.execCommand('copy');\n      if (successful) {\n        setCopied(true);\n        setTimeout(() => setCopied(false), 2000);\n      }\n    } catch (err) {\n      console.error('Erreur lors de la tentative de copie', err);\n    }\n\n    document.body.removeChild(textArea);\n  };\n\n  return (\n    <div className=\"json-widget\">\n      <div className=\"json-content\">\n        <pre>{jsonText}</pre>\n      </div>\n      <button \n        className=\"copy-button primary\" \n        onClick={handleCopy}\n      >\n        {copied ? \"Copié !\" : \"Copier\"}\n      </button>\n    </div>\n  );\n}\n\nfunction App() {\n  const sampleJson = JSON.stringify(appsmith.model, null, 2);\n  \n  return (\n    <div className=\"app\">\n      <JsonDisplayWidget jsonText={sampleJson} />\n    </div>\n  );\n}\n\nappsmith.onReady(() => {\n    ReactDOM.render(<App />, document.getElementById(\"root\"));\n});"
+  },
+  "version": 1,
+  "widgetId": "zkenqw3yki",
+  "widgetName": "Custom2"
+}

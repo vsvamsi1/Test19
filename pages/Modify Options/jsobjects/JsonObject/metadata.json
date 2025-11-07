@@ -1,0 +1,36 @@
+{
+  "gitSyncId": "687618c41fcbb25154cc9bcd_6f2a04f6-c786-49e9-b65a-d948353bbdc4",
+  "id": "Modify Options_JsonObject",
+  "unpublishedCollection": {
+    "name": "JsonObject",
+    "pageId": "Modify Options",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "contractDefaultOptions",
+        "value": "{}"
+      },
+      {
+        "name": "diffs",
+        "value": "null"
+      },
+      {
+        "name": "isLoading",
+        "value": "true"
+      },
+      {
+        "name": "versionToRestore",
+        "value": "\"\""
+      },
+      {
+        "name": "isVerified",
+        "value": "false"
+      },
+      {
+        "name": "isValid",
+        "value": "false"
+      }
+    ]
+  }
+}

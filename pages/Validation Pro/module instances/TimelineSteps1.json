@@ -1,0 +1,33 @@
+{
+  "gitSyncId": "67daf58d0ca7fb78d41c818a_2ae0dc3f-2c85-4027-a5eb-cdf47e0de251",
+  "id": "Validation Pro_TimelineSteps1",
+  "moduleUUID": "06381f0c-04ae-4da8-9739-087fd854a52d",
+  "packageUUID": "ff99cefa-0ad8-41aa-8cee-3b35555214ef",
+  "type": "UI_MODULE",
+  "unpublishedModuleInstance": {
+    "contextType": "PAGE",
+    "inputs": {
+      "endState": "CA",
+      "stepId": "4"
+    },
+    "moduleInputs": {
+      "amsnpamjsb": {
+        "controlType": "INPUT_TEXT",
+        "defaultValue": "CA",
+        "id": "amsnpamjsb",
+        "label": "endState",
+        "propertyName": "inputs.endState"
+      },
+      "ptqqddxwpo": {
+        "controlType": "INPUT_TEXT",
+        "defaultValue": "4",
+        "id": "ptqqddxwpo",
+        "label": "stepId",
+        "propertyName": "inputs.stepId"
+      }
+    },
+    "name": "TimelineSteps1",
+    "pageId": "Validation Pro",
+    "widgetId": "w4dc4tawr6"
+  }
+}

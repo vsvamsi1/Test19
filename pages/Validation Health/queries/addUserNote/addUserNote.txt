@@ -1,0 +1,5 @@
+mutation addUserNote($userId: String!, $content: String!) {
+	addUserNote(userId: $userId, content: $content) {
+		id
+	}
+}

@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "65a6ac3f671c3345d0868803_0c9a50b9-7be5-44cf-9ade-7f2e8ef0c64d",
+  "id": "Promote User to Co-courtage_JSObject1",
+  "unpublishedCollection": {
+    "name": "JSObject1",
+    "pageId": "Promote User to Co-courtage",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "myVar1",
+        "value": "[]"
+      },
+      {
+        "name": "myVar2",
+        "value": "{}"
+      }
+    ]
+  }
+}

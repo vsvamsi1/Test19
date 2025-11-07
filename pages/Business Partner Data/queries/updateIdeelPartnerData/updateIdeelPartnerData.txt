@@ -1,0 +1,12 @@
+mutation updateIdeelPartnerData($id: String!, $input: IdeelPartnerDataUpdateInput!) {
+    updateIdeelPartnerData(ideelPartnerId: $id, input: $input) {
+      id
+      title
+      logoLabel
+      referralCode
+      leftTraitText
+      rightTraitText
+      referralCodeLabel
+      ownerName
+    }
+  }

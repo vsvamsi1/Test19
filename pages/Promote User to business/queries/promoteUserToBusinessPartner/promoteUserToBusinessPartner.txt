@@ -1,0 +1,3 @@
+mutation promoteUserToBusinessPartner ($userEmail: String!, $companyName: String) {
+	promoteUserToBusinessPartner(userEmail : $userEmail, companyName: $companyName)
+}

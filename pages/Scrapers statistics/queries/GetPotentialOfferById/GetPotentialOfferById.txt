@@ -1,0 +1,21 @@
+query getPotentialOfferById($offerId: String!) {
+  getPotentialOfferById(offerId: $offerId) {
+		procedureId
+    userId
+		recurrentSubscriptionId
+		runId
+		partner
+		name
+		price
+		state
+		link
+		id
+		createdAt
+		offerRun {
+      data
+    }
+		procedure {
+      category
+    }
+	}
+}

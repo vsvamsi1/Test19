@@ -1,0 +1,40 @@
+{
+  "gitSyncId": "687618c41fcbb25154cc9bcd_2529042a-9d24-42f6-836a-a026bbe16169",
+  "id": "Modify Options_Constant",
+  "unpublishedCollection": {
+    "name": "Constant",
+    "pageId": "Modify Options",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "defaultCategoryValues",
+        "value": "{\n  \"options\": {},\n  \"optionsDetails\": {},\n  \"optionsCategories\": {}\n}"
+      },
+      {
+        "name": "defaultOfferValues",
+        "value": "{\n  \"values\": {},\n  \"ratings\": {},\n  \"customizable\": {},\n  \"informations_paper\": \"\"\n}"
+      },
+      {
+        "name": "optionsTypes",
+        "value": "[{\n  label: \"number\",\n  value: \"number\"\n}, {\n  label: \"string\",\n  value: \"string\"\n}, {\n  label: \"boolean\",\n  value: \"boolean\"\n}]"
+      },
+      {
+        "name": "defaultCategoryBackgroundColor",
+        "value": "\"#82DB3514\""
+      },
+      {
+        "name": "defaultCategoryTextColor",
+        "value": "\"#82DB35\""
+      },
+      {
+        "name": "optionTypeDefaultValues",
+        "value": "{\n  \"number\": 0,\n  \"string\": \"\",\n  \"boolean\": false\n}"
+      },
+      {
+        "name": "specialsOptionsDefaultValues",
+        "value": "{\n  \"replacement_value\": \"used_value\"\n}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,3 @@
+mutation promoteUserToAmbassador ($userEmail: String!) {
+	promoteUserToAmbassador(userEmail : $userEmail)
+}

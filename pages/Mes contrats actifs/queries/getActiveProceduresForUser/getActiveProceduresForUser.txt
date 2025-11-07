@@ -1,0 +1,24 @@
+query getActiveProceduresForUser($email: String!){
+	getActiveProceduresForUser(email: $email) {
+		user {
+			email
+			id
+			firstName
+			lastName
+			phoneNumber
+		}
+		recurrentSubscription {
+			subCategory {
+				name
+			}
+		}
+		id
+		createdAt
+		recurrentSubscriptionId
+		type
+		currentState 
+		endState 
+		category
+		currentStepId
+	}
+}

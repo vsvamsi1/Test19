@@ -1,0 +1,12 @@
+query getUserByPhoneNumber($userPhoneNumber: String!) {
+	getUserByPhoneNumber(userPhoneNumber: $userPhoneNumber) {
+		id
+		email
+		firstName
+		lastName
+		clientStatus
+		createdAt
+		accountStatus
+		phoneNumber
+	}
+}

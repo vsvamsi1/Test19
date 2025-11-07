@@ -1,0 +1,138 @@
+query getAllOngoingProcedures($before: String, $after: String, $first: Float, $last: Float){
+	getAllOngoingProcedures(before: $before, after: $after, first : $first , last: $last) {
+		pageInfo {
+			hasNextPage 
+			hasPreviousPage
+			startCursor
+			endCursor
+		}
+		edges {
+			node {
+				user{email
+					id
+firstName
+lastName
+phoneNumber
+
+				}
+				id
+		createdAt
+		updatedAt
+		recurrentSubscriptionId
+		type
+		currentState 
+		endState 
+		category
+		askForStaffAction
+		askForStaffAt
+		currentStep {
+			id
+			createdAt
+			updatedAt
+			stepType 
+			isUserActionNeeded
+			action
+			state 
+			version
+			webviewUrl
+			webviewScreenData {
+				screenTitle
+				goBackModalTitle
+				goBackModalDescription
+				introTitle
+				introDescription
+				guidelineTitle
+				guidelineDescription
+				buttonTitle
+				buttonDescription
+				}
+			navigateTo 
+			startedAt
+			completedAt
+		}
+		procedureSteps {
+		id
+		createdAt
+		updatedAt
+		
+		isUserActionNeeded
+		action
+		state 
+		version
+		webviewUrl
+		webviewScreenData {
+			screenTitle
+			goBackModalTitle
+			goBackModalDescription
+			introTitle
+			introDescription
+			guidelineTitle
+			guidelineDescription
+			buttonTitle
+			buttonDescription
+			}
+		navigateTo 
+		startedAt
+		completedAt	
+		}
+		currentStepId
+		recurrentSubscription {
+			id
+			createdAt
+			updatedAt
+			userId
+			subCategory {
+				name
+				label
+			}
+				partner {
+				id
+				name
+				label
+				categoryId
+				mainColor
+				imageSource
+				}
+			state 
+			optimizationState
+			active
+			muted
+			mutedUntil
+			ideelManaged
+			addedBy 
+			addedByUserId
+			partnerLabel
+			actions {
+				canBeOptimized
+				canBeTerminatedByLetter
+				canBeTerminatedDigitally
+				canRaiseInsuranceClaim
+				canRequestInsuranceDoc
+				canEditInsuranceContract
+				canRenegotiateTelecomContract
+				canRenegotiateInsuranceContract
+				canManageSubscriptionIssues
+			}
+			partnerContact {
+				phones
+				emails
+				}
+			potentialSaving
+			ratingLabel 
+			ratingScore
+			insuranceClaimUrl
+			insuranceDocRequestUrl
+			insuranceContractEditUrl
+			insuranceContractRenegotiateUrl
+			telecomContractRenegotiateUrl
+			subscriptionIssueManageUrl
+			price
+			withCommitment
+			periodicity
+		}
+			}
+			cursor
+		}
+	}
+}
+	

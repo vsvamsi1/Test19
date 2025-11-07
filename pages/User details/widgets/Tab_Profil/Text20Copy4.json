@@ -1,0 +1,55 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 32,
+  "dynamicBindingPathList": [
+    {
+      "key": "truncateButtonColor"
+    },
+    {
+      "key": "fontFamily"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "text"
+    }
+  ],
+  "dynamicHeight": "AUTO_HEIGHT",
+  "dynamicTriggerPathList": [],
+  "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+  "fontSize": "0.875rem",
+  "fontStyle": "",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "ui6qjjs4lx",
+  "leftColumn": 20,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 16,
+  "mobileLeftColumn": 18,
+  "mobileRightColumn": 34,
+  "mobileTopRow": 12,
+  "needsErrorInfo": false,
+  "originalBottomRow": 32,
+  "originalTopRow": 12,
+  "overflow": "NONE",
+  "parentColumnSpace": 20.5625,
+  "parentId": "4xjns6gd90",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 32,
+  "shouldTruncate": false,
+  "text": "{{ findUserByEmail.data.data.findUserByEmail.userSituations[0] ? \"->\" : \"\" }} {{ findUserByEmail.data.data.findUserByEmail.userSituations[0] || \"\" }}\n\n{{ findUserByEmail.data.data.findUserByEmail.userSituations[1] ? \"->\" : \"\" }} {{ findUserByEmail.data.data.findUserByEmail.userSituations[1] || \"\" }}\n\n{{ findUserByEmail.data.data.findUserByEmail.userSituations[2] ? \"->\" : \"\" }} {{ findUserByEmail.data.data.findUserByEmail.userSituations[2] || \"\" }}\n\n{{ findUserByEmail.data.data.findUserByEmail.userSituations[3] ? \"->\" : \"\" }} {{ findUserByEmail.data.data.findUserByEmail.userSituations[3] || \"\" }}\n\n{{ findUserByEmail.data.data.findUserByEmail.userSituations[4] ? \"->\" : \"\" }} {{ findUserByEmail.data.data.findUserByEmail.userSituations[4] || \"\" }}\n\n{{ findUserByEmail.data.data.findUserByEmail.userSituations[5] ? \"->\" : \"\" }} {{ findUserByEmail.data.data.findUserByEmail.userSituations[5] || \"\" }}",
+  "textAlign": "LEFT",
+  "textColor": "#596d7b",
+  "topRow": 12,
+  "truncateButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "4e4d9gu7mn",
+  "widgetName": "Text20Copy4"
+}

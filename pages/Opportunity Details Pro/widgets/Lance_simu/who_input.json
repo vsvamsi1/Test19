@@ -1,0 +1,72 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 39,
+  "boxShadow": "none",
+  "defaultOptionValue": "{{ ((options, serverSideFiltering) => ( getProcedureDetails.data.data.getProcedureDetails.questionList[6].pickedAnswer))(who_input.options, who_input.serverSideFiltering) }}",
+  "displayName": "Select",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "defaultOptionValue"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "hideCard": false,
+  "iconSVG": "/static/media/icon.a7b19dc8b31d68fcff57f1d2c0084a18.svg",
+  "isDeprecated": false,
+  "isDisabled": false,
+  "isFilterable": false,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "83noyn5u7g",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "Qui est concerné par l'assurance ?",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 28,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 39,
+  "mobileLeftColumn": 28,
+  "mobileRightColumn": 48,
+  "mobileTopRow": 32,
+  "optionLabel": "name",
+  "optionValue": "code",
+  "parentColumnSpace": 12.5,
+  "parentId": "cswpvfl669",
+  "parentRowSpace": 10,
+  "placeholderText": "Select option",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 59,
+  "searchTags": [
+    "dropdown"
+  ],
+  "serverSideFiltering": false,
+  "sourceData": "[\n  {\n    \"name\": \"moi\",\n    \"code\": \"moi\"\n  },\n  {\n    \"name\": \"moi et mon conjoint\",\n    \"code\": \"moi_et_mon_conjoint\"\n  },\n  {\n    \"name\": \"moi et mes enfants\",\n    \"code\": \"moi_et_mes_enfants\"\n  },\n  {\n    \"name\": \"moi, mon conjoint, mes enfants\",\n    \"code\": \"moi_mon_conjoint_mes_enfants\"\n  }\n]",
+  "tags": [
+    "Suggested",
+    "Select"
+  ],
+  "topRow": 32,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "demqpj82f9",
+  "widgetName": "who_input"
+}

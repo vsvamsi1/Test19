@@ -1,0 +1,13 @@
+query findUserByEmail ($userEmail : String !){
+	findUserByEmail (userEmail : $userEmail ){
+		id
+		email
+		firstName
+		lastName
+		phoneNumber
+		dateBirth
+		occupation
+		maritalStatus
+		createdAt
+	}
+}

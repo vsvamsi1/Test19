@@ -1,0 +1,3 @@
+mutation resetBankConnection ($userEmail: String!) {
+	resetBankConnection (userEmail: $userEmail)
+}

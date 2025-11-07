@@ -1,0 +1,68 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "alignment": "left",
+  "animateLoading": true,
+  "bottomRow": 37,
+  "boxShadow": "none",
+  "defaultOptionValue": "{{ getLastHousingRunData.data.data.getLastHousingRunData.userHousingInfo?.housing_pump || \"\" }}",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "defaultOptionValue"
+    },
+    {
+      "key": "isVisible"
+    }
+  ],
+  "dynamicHeight": "AUTO_HEIGHT",
+  "dynamicPropertyPathList": [
+    {
+      "key": "isVisible"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "flexVerticalAlignment": "start",
+  "isDisabled": false,
+  "isInline": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": "{{Mapping_questions.isHouse()}}",
+  "key": "u1ukfac3cn",
+  "label": "Y a-t-il une pompe à chaleur ?",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 22,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "mobileBottomRow": 21,
+  "mobileLeftColumn": 1,
+  "mobileRightColumn": 21,
+  "mobileTopRow": 15,
+  "needsErrorInfo": false,
+  "options": [
+    {
+      "label": "Oui",
+      "value": "oui"
+    },
+    {
+      "label": "Non",
+      "value": "non"
+    }
+  ],
+  "originalBottomRow": 37,
+  "originalTopRow": 31,
+  "parentColumnSpace": 16.1184814453125,
+  "parentId": "2n1feokq8x",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 42,
+  "topRow": 31,
+  "type": "RADIO_GROUP_WIDGET",
+  "version": 1,
+  "widgetId": "9lil7gr17r",
+  "widgetName": "pompeSelect"
+}

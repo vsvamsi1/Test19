@@ -1,0 +1,9 @@
+query getProcedureDetails ($procedureId: ID!){
+	getProcedureDetails (procedureId : $procedureId ) {
+		housingChoice {
+			address {
+				fullAddress
+			}
+		}
+	}
+}

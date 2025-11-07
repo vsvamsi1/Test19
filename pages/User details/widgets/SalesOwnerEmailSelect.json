@@ -1,0 +1,71 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 21,
+  "boxShadow": "none",
+  "defaultOptionValue": "{{ ((options, serverSideFiltering) => ( findUserByEmail.data.data.findUserByEmail.salesOwnerName))(SalesOwnerEmailSelect.options, SalesOwnerEmailSelect.serverSideFiltering) }}",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "sourceData"
+    },
+    {
+      "key": "defaultOptionValue"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "isDisabled": "",
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "atb0z3olwy",
+  "labelAlignment": "left",
+  "labelPosition": "Auto",
+  "labelText": "Resp. Sales",
+  "labelTextSize": "0.875rem",
+  "labelTooltip": "Le titulaire de tous les contrats",
+  "labelWidth": "4",
+  "leftColumn": 54,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 7,
+  "mobileLeftColumn": 16,
+  "mobileRightColumn": 36,
+  "mobileTopRow": 0,
+  "needsErrorInfo": false,
+  "optionLabel": "label",
+  "optionValue": "value",
+  "originalBottomRow": 58,
+  "originalTopRow": 54,
+  "parentColumnSpace": 5.384556293487549,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "placeholderText": "Select owner",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 64,
+  "serverSideFiltering": false,
+  "sourceData": "{{\n  (() => {\n    const emailOptions = Sales_List.data.map((obj) => {\n      return { label: obj.Emails, value: obj.Emails };\n    });\n\n    const defaultEmail = findUserByEmail.data.data.findUserByEmail.salesOwnerName;\n\n    // If defaultEmail is not empty and not in the list, add it\n    if (defaultEmail && !emailOptions.some((opt) => opt.value === defaultEmail)) {\n      emailOptions.push({ label: defaultEmail, value: defaultEmail });\n    }\n\n    return emailOptions;\n  })()\n}}\n",
+  "topRow": 13,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "578ajstkcz",
+  "widgetName": "SalesOwnerEmailSelect"
+}

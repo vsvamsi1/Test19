@@ -1,0 +1,5 @@
+query getContractOptionsOffers {
+	getContractOptionsOffers {
+    contractOptionsOffers
+  } 
+}

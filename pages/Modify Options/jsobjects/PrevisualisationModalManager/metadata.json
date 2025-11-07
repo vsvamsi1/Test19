@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "687618c41fcbb25154cc9bcd_5a217b8d-1d77-48a0-9943-b4b9c1854515",
+  "id": "Modify Options_PrevisualisationModalManager",
+  "unpublishedCollection": {
+    "name": "PrevisualisationModalManager",
+    "pageId": "Modify Options",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "selectedVersionId",
+        "value": "\"\""
+      }
+    ]
+  }
+}

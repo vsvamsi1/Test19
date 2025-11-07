@@ -1,0 +1,25 @@
+{
+  "gitSyncId": "67daf58d0ca7fb78d41c818a_40c481d0-2a9d-43ec-b0a4-7bc49f8e193d",
+  "id": "Home_SideNavBar1",
+  "moduleUUID": "0aac44c6-34a7-45f1-9894-e4a7b2ecc24f",
+  "packageUUID": "c10feffd-bf4c-4ec0-92f4-660607e16ace",
+  "type": "UI_MODULE",
+  "unpublishedModuleInstance": {
+    "contextType": "PAGE",
+    "inputs": {
+      "mainPage": "Dashboard"
+    },
+    "moduleInputs": {
+      "emrosycjyy": {
+        "controlType": "INPUT_TEXT",
+        "defaultValue": "",
+        "id": "emrosycjyy",
+        "label": "mainPage",
+        "propertyName": "inputs.mainPage"
+      }
+    },
+    "name": "SideNavBar1",
+    "pageId": "Home",
+    "widgetId": "ocg2f5vwgp"
+  }
+}

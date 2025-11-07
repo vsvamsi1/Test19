@@ -1,0 +1,27 @@
+query getAllReferrals  ($first: Float, $before: String, $after: String, $last: Float) {
+	getAllReferrals (first: $first, before: $before, after: $after, last: $last)   {
+		pageInfo {
+			hasNextPage
+			hasPreviousPage
+			startCursor
+			endCursor
+		}
+		edges {
+			node {
+				id 
+				userId
+				firstLevelCount
+				secondLevelCount
+				thirdLevelCount
+				firstLevelPotentialGains
+				secondLevelPotentialGains
+				thirdLevelPotentialGains
+				firstLevelGains
+				secondLevelGains
+				thirdLevelGains
+				coinsTotal
+				referralLevel
+			}
+		}
+	}
+}

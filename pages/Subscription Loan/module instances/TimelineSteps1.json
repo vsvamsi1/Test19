@@ -1,0 +1,41 @@
+{
+  "gitSyncId": "67daf58d0ca7fb78d41c818a_c229368b-4df0-45c1-a9c8-5c25e76ae9a3",
+  "id": "Subscription Loan_TimelineSteps1",
+  "moduleUUID": "06381f0c-04ae-4da8-9739-087fd854a52d",
+  "packageUUID": "ff99cefa-0ad8-41aa-8cee-3b35555214ef",
+  "type": "UI_MODULE",
+  "unpublishedModuleInstance": {
+    "contextType": "PAGE",
+    "dynamicBindingPathList": [
+      {
+        "key": "stepId"
+      },
+      {
+        "key": "endState"
+      }
+    ],
+    "inputs": {
+      "endState": "{{getProcedureById.data.data.getProcedureById.endState}}",
+      "stepId": "{{getProcedureById.data.data.getProcedureById.currentStepId + 1}}"
+    },
+    "moduleInputs": {
+      "amsnpamjsb": {
+        "controlType": "INPUT_TEXT",
+        "defaultValue": "CA",
+        "id": "amsnpamjsb",
+        "label": "endState",
+        "propertyName": "inputs.endState"
+      },
+      "ptqqddxwpo": {
+        "controlType": "INPUT_TEXT",
+        "defaultValue": "4",
+        "id": "ptqqddxwpo",
+        "label": "stepId",
+        "propertyName": "inputs.stepId"
+      }
+    },
+    "name": "TimelineSteps1",
+    "pageId": "Subscription Loan",
+    "widgetId": "1m67l1whpe"
+  }
+}

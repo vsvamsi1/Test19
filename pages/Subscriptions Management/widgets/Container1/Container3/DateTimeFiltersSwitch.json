@@ -1,0 +1,55 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "alignWidget": "LEFT",
+  "animateLoading": true,
+  "bottomRow": 15,
+  "boxShadow": "none",
+  "defaultSwitchState": false,
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicHeight": "AUTO_HEIGHT",
+  "dynamicPropertyPathList": [
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onChange"
+    }
+  ],
+  "isDisabled": "{{ Search.isLoading }}",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "6w6wwmgc5g",
+  "label": "Filtrer par date",
+  "labelPosition": "Right",
+  "leftColumn": 0,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "mobileBottomRow": 13,
+  "mobileLeftColumn": 0,
+  "mobileRightColumn": 7,
+  "mobileTopRow": 9,
+  "needsErrorInfo": false,
+  "onChange": "{{resetWidget(\"StartDate\", true);\nresetWidget(\"EndDate\", true);}}",
+  "originalBottomRow": 15,
+  "originalTopRow": 7,
+  "parentColumnSpace": 20.08990478515625,
+  "parentId": "9ftay52554",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 8,
+  "topRow": 7,
+  "type": "SWITCH_WIDGET",
+  "version": 1,
+  "widgetId": "d8vir33szc",
+  "widgetName": "DateTimeFiltersSwitch"
+}

@@ -1,0 +1,7 @@
+query getAllStandardPartners {
+	getAllStandardPartners {
+		id
+    ownerName
+		status
+	}
+}

@@ -1,0 +1,25 @@
+{
+  "gitSyncId": "67daf58d0ca7fb78d41c818a_c3d0225d-0ed6-40e8-8540-3d001134263f",
+  "id": "Opportunity Details Health_AirCallHistory1",
+  "moduleUUID": "5e6b8c9f-a94b-4f82-ac55-4f2f217591db",
+  "packageUUID": "6be69ef9-1909-45ad-b8c8-3990e984030e",
+  "type": "UI_MODULE",
+  "unpublishedModuleInstance": {
+    "contextType": "PAGE",
+    "inputs": {
+      "phoneNumber": ""
+    },
+    "moduleInputs": {
+      "zdyvcgdzyo": {
+        "controlType": "INPUT_TEXT",
+        "defaultValue": "",
+        "id": "zdyvcgdzyo",
+        "label": "phoneNumber",
+        "propertyName": "inputs.phoneNumber"
+      }
+    },
+    "name": "AirCallHistory1",
+    "pageId": "Opportunity Details Health",
+    "widgetId": "ejdd91aq08"
+  }
+}

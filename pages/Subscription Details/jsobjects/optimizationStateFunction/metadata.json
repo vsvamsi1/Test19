@@ -1,0 +1,24 @@
+{
+  "gitSyncId": "639b408e7eca0572cd5edff1_63d7a4077eca0572cd5ee4b8",
+  "id": "Subscription Details_optimizationStateFunction",
+  "unpublishedCollection": {
+    "name": "optimizationStateFunction",
+    "pageId": "Subscription Details",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "myVar1",
+        "value": "[]"
+      },
+      {
+        "name": "myVar2",
+        "value": "{}"
+      },
+      {
+        "name": "state_map",
+        "value": "{\n  \"NO_STATE\": \"No state\",\n  \"INFO_MISSING\": \"Info(s) manquante(s)\",\n  \"OPTIMIZABLE\": \"Optimisable\",\n  \"OPTIMIZED\": \"Optimisé\",\n  \"MUTED\": \"Mis en sourdine\",\n  \"NOT_OPTIMIZABLE\": \"Non-optimisable\",\n  \"BEING_OPTIMIZED\": \"En cours d'optimisation\",\n  \"BEING_TERMINATED\": \"en cours de résiliation\",\n  \"BEING_CREATED\": \"En cours de création\"\n}"
+      }
+    ]
+  }
+}

@@ -1,0 +1,7 @@
+mutation promoteUserToCoCourtage (
+	$userEmail: String!
+){
+	promoteUserToCoCourtage (
+		userEmail : $userEmail
+	)
+}

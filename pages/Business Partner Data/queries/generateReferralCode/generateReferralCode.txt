@@ -1,0 +1,7 @@
+mutation generateIdeelPartnerReferralCode($id: String!, $code: String!) {
+    generateIdeelPartnerReferralCode(ideelPartnerId: $id, referralCode: $code) {
+      id
+      referralCode
+		  status
+    }
+  }

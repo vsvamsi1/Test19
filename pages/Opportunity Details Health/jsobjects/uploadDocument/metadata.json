@@ -1,0 +1,11 @@
+{
+  "gitSyncId": "67fd434227f13a6633b21fa8_728d4ffe-4ae6-4400-82fe-b16beb5b4ab2",
+  "id": "Opportunity Details Health_uploadDocument",
+  "unpublishedCollection": {
+    "name": "uploadDocument",
+    "pageId": "Opportunity Details Health",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": []
+  }
+}

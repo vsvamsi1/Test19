@@ -1,0 +1,11 @@
+{
+  "gitSyncId": "685084381fcbb25154cc2bf1_585bbc96-d1d2-4413-8f24-931eebff3e15",
+  "id": "Opportunity Details Energy_uploadDocument",
+  "unpublishedCollection": {
+    "name": "uploadDocument",
+    "pageId": "Opportunity Details Energy",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": []
+  }
+}

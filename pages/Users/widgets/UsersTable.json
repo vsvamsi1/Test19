@@ -1,0 +1,478 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "allowAddNewRow": false,
+  "animateLoading": true,
+  "borderColor": "#d9ebff",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": "1",
+  "bottomRow": 116,
+  "boxShadow": "none",
+  "canFreezeColumn": false,
+  "cellBackground": "",
+  "childStylesheet": {
+    "button": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    },
+    "editActions": {
+      "discardBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "discardButtonColor": "{{appsmith.theme.colors.primaryColor}}",
+      "saveBorderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "saveButtonColor": "{{appsmith.theme.colors.primaryColor}}"
+    },
+    "iconButton": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "buttonColor": "{{appsmith.theme.colors.primaryColor}}"
+    },
+    "menuButton": {
+      "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+      "boxShadow": "none",
+      "menuColor": "{{appsmith.theme.colors.primaryColor}}"
+    }
+  },
+  "columnOrder": [
+    "customColumn5",
+    "customColumn1",
+    "customColumn2",
+    "customColumn6",
+    "customColumn8",
+    "customColumn10",
+    "customColumn7",
+    "customColumn9",
+    "node"
+  ],
+  "columnUpdatedAt": 1.75870141807E12,
+  "columnWidthMap": {
+    "cursor": 123,
+    "customColumn1": 162,
+    "customColumn2": 122,
+    "customColumn4": 201,
+    "customColumn5": 207,
+    "customColumn6": 202.158203125,
+    "customColumn7": 159,
+    "node": 152,
+    "status": 150,
+    "step": 109,
+    "task": 282
+  },
+  "defaultPageSize": 0,
+  "defaultSelectedRowIndex": "0",
+  "defaultSelectedRowIndices": [
+    0
+  ],
+  "delimiter": ",",
+  "displayName": "Table",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "primaryColumns.customColumn1.computedValue"
+    },
+    {
+      "key": "primaryColumns.customColumn2.computedValue"
+    },
+    {
+      "key": "primaryColumns.customColumn5.computedValue"
+    },
+    {
+      "key": "tableData"
+    },
+    {
+      "key": "primaryColumns.customColumn6.buttonLabel"
+    },
+    {
+      "key": "primaryColumns.customColumn7.computedValue"
+    },
+    {
+      "key": "primaryColumns.customColumn5.cellBackground"
+    },
+    {
+      "key": "primaryColumns.customColumn8.computedValue"
+    },
+    {
+      "key": "primaryColumns.customColumn8.isCellVisible"
+    },
+    {
+      "key": "primaryColumns.customColumn9.computedValue"
+    },
+    {
+      "key": "primaryColumns.node.computedValue"
+    },
+    {
+      "key": "primaryColumns.customColumn10.computedValue"
+    },
+    {
+      "key": "primaryColumns.customColumn10.isCellVisible"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onRowSelected"
+    },
+    {
+      "key": "tableData"
+    },
+    {
+      "key": "cellBackground"
+    },
+    {
+      "key": "primaryColumns.customColumn5.cellBackground"
+    },
+    {
+      "key": "primaryColumns.customColumn8.isCellVisible"
+    },
+    {
+      "key": "onPageChange"
+    },
+    {
+      "key": "primaryColumns.customColumn10.isCellVisible"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onRowSelected"
+    },
+    {
+      "key": "onPageChange"
+    },
+    {
+      "key": "primaryColumns.customColumn6.onClick"
+    }
+  ],
+  "enableClientSideSearch": true,
+  "enableServerSideFiltering": false,
+  "hideCard": false,
+  "horizontalAlignment": "CENTER",
+  "iconSVG": "/static/media/icon.db8a9cbd2acd22a31ea91cc37ea2a46c.svg",
+  "inlineEditingSaveOption": "ROW_LEVEL",
+  "isDeprecated": false,
+  "isLoading": false,
+  "isSortable": true,
+  "isVisible": true,
+  "isVisibleDownload": false,
+  "isVisibleFilters": false,
+  "isVisiblePagination": true,
+  "isVisibleSearch": false,
+  "key": "u4t0k5t6f1",
+  "label": "Data",
+  "leftColumn": 14,
+  "multiRowSelection": false,
+  "onPageChange": "{{ Search.searchUsers() }}",
+  "onRowSelected": "",
+  "originalBottomRow": 116,
+  "originalTopRow": 17,
+  "parentColumnSpace": 19.123046875,
+  "parentId": "0",
+  "parentRowSpace": 10,
+  "primaryColumnId": "node",
+  "primaryColumns": {
+    "customColumn1": {
+      "alias": "Prénom",
+      "allowCellWrapping": false,
+      "buttonStyle": "rgb(3, 179, 101)",
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = UsersTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (  utils.capitalize(currentRow.node.firstName) )) :   utils.capitalize(currentRow.node.firstName)  })()}}",
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "CENTER",
+      "id": "customColumn1",
+      "index": 2,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Prénom",
+      "labelColor": "#FFFFFF",
+      "originalId": "customColumn1",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "customColumn10": {
+      "alias": "État du compte",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "buttonStyle": "rgb(3, 179, 101)",
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = UsersTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( utils.AccountStatusMap[currentRow.node.accountStatus])) :  utils.AccountStatusMap[currentRow.node.accountStatus] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "CENTER",
+      "id": "customColumn10",
+      "index": 10,
+      "isCellEditable": false,
+      "isCellVisible": "{{UsersTable.processedTableData.map((currentRow, currentIndex) => ( appsmith.store.ctx.role === utils.UserType.Staff))}}",
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "État du compte",
+      "labelColor": "#FFFFFF",
+      "notation": "standard",
+      "originalId": "customColumn10",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "customColumn2": {
+      "alias": "Nom",
+      "allowCellWrapping": false,
+      "buttonStyle": "rgb(3, 179, 101)",
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = UsersTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (  utils.capitalize(currentRow.node.lastName) )) :   utils.capitalize(currentRow.node.lastName)  })()}}",
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "CENTER",
+      "id": "customColumn2",
+      "index": 3,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Nom",
+      "labelColor": "#FFFFFF",
+      "originalId": "customColumn2",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "customColumn5": {
+      "alias": "Email",
+      "allowCellWrapping": false,
+      "buttonStyle": "rgb(3, 179, 101)",
+      "cellBackground": "{{UsersTable.processedTableData.map((currentRow, currentIndex) => (  currentRow[\"node\"].deleted ? \"red\" : undefined ))}}",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = UsersTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"node\"].email)) :  currentRow[\"node\"].email })()}}",
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "CENTER",
+      "id": "customColumn5",
+      "index": 6,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Email",
+      "labelColor": "#FFFFFF",
+      "originalId": "customColumn5",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "customColumn6": {
+      "alias": "Détails d'un utilisateur",
+      "allowCellWrapping": false,
+      "borderRadius": "0.375rem",
+      "boxShadow": "0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06)",
+      "buttonColor": "#f6c136",
+      "buttonLabel": "{{UsersTable.processedTableData.map((currentRow, currentIndex) => ( 'Voir les détails'))}}",
+      "buttonStyle": "rgb(3, 179, 101)",
+      "buttonVariant": "PRIMARY",
+      "cellBackground": "",
+      "columnType": "button",
+      "computedValue": "",
+      "customAlias": "",
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "CENTER",
+      "id": "customColumn6",
+      "index": 7,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Détails d'un utilisateur",
+      "labelColor": "#FFFFFF",
+      "onClick": "{{navigateTo('User details', {\n  email: currentRow.Email\n}, 'NEW_WINDOW');}}",
+      "originalId": "customColumn6",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "customColumn7": {
+      "alias": "customColumn7",
+      "allowCellWrapping": false,
+      "buttonStyle": "rgb(3, 179, 101)",
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = UsersTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => (  dayjs(currentRow.node.createdAt).format(\"DD/MM/YYYY\") )) :   dayjs(currentRow.node.createdAt).format(\"DD/MM/YYYY\")  })()}}",
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "CENTER",
+      "id": "customColumn7",
+      "index": 8,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Date de création",
+      "labelColor": "#FFFFFF",
+      "originalId": "customColumn7",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "customColumn8": {
+      "alias": "Statut client",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "buttonStyle": "rgb(3, 179, 101)",
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = UsersTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( utils.ClientStatusMap[currentRow.node.clientStatus])) :  utils.ClientStatusMap[currentRow.node.clientStatus] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "CENTER",
+      "id": "customColumn8",
+      "index": 9,
+      "isCellEditable": false,
+      "isCellVisible": "{{UsersTable.processedTableData.map((currentRow, currentIndex) => ( appsmith.store.ctx.role === utils.UserType.Staff))}}",
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Statut client",
+      "labelColor": "#FFFFFF",
+      "notation": "standard",
+      "originalId": "customColumn8",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "customColumn9": {
+      "alias": "Numéro",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "buttonStyle": "rgb(3, 179, 101)",
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = UsersTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"node\"].phoneNumber)) :  currentRow[\"node\"].phoneNumber })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "horizontalAlignment": "CENTER",
+      "id": "customColumn9",
+      "index": 10,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": true,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": true,
+      "label": "Numéro",
+      "labelColor": "#FFFFFF",
+      "notation": "standard",
+      "originalId": "customColumn9",
+      "sticky": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    },
+    "node": {
+      "alias": "node",
+      "allowCellWrapping": false,
+      "allowSameOptionsInNewRow": true,
+      "cellBackground": "",
+      "columnType": "text",
+      "computedValue": "{{(() => { const tableData = UsersTable.processedTableData || []; return tableData.length > 0 ? tableData.map((currentRow, currentIndex) => ( currentRow[\"node\"])) :  currentRow[\"node\"] })()}}",
+      "currencyCode": "USD",
+      "decimals": 0,
+      "enableFilter": true,
+      "enableSort": true,
+      "fontStyle": "",
+      "horizontalAlignment": "CENTER",
+      "id": "node",
+      "index": 0,
+      "isCellEditable": false,
+      "isCellVisible": true,
+      "isDerived": false,
+      "isDisabled": false,
+      "isDiscardVisible": true,
+      "isEditable": false,
+      "isSaveVisible": true,
+      "isVisible": false,
+      "label": "node",
+      "notation": "standard",
+      "originalId": "node",
+      "sticky": "",
+      "textColor": "",
+      "textSize": "0.875rem",
+      "thousandSeparator": true,
+      "validation": {},
+      "verticalAlignment": "CENTER",
+      "width": 150
+    }
+  },
+  "renderMode": "CANVAS",
+  "rightColumn": 64,
+  "searchKey": "",
+  "serverSidePaginationEnabled": true,
+  "showInlineEditingOptionDropdown": true,
+  "tableData": "{{ Search.UserTableData }}",
+  "textSize": "0.875rem",
+  "topRow": 17,
+  "totalRecordsCount": "",
+  "type": "TABLE_WIDGET_V2",
+  "version": 1,
+  "verticalAlignment": "CENTER",
+  "widgetId": "hizbx02dvy",
+  "widgetName": "UsersTable"
+}

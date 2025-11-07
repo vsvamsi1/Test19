@@ -1,0 +1,64 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 6,
+  "boxShadow": "none",
+  "defaultOptionValue": "all",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onOptionChange"
+    }
+  ],
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": true,
+  "isVisible": true,
+  "key": "v3piglzbmi",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "Scraper",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 1,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 6,
+  "mobileLeftColumn": 1,
+  "mobileRightColumn": 21,
+  "mobileTopRow": 0,
+  "needsErrorInfo": false,
+  "onOptionChange": "",
+  "optionLabel": "name",
+  "optionValue": "code",
+  "parentColumnSpace": 20.251205444335938,
+  "parentId": "r06ezhj8eu",
+  "parentRowSpace": 10,
+  "placeholderText": "Select option",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 21,
+  "serverSideFiltering": false,
+  "sourceData": "[\n  {\n    \"name\": \"Tous les scapers\",\n    \"code\": \"all\"\n  },\n\t{\n\t\t\"name\": \"Acheel\",\n\t\t\"code\": \"acheel\"\n\t},\n\t{\n\t\t\"name\": \"Ami3f\",\n\t\t\"code\": \"ami_trois_f\"\n\t},\n\t{\n\t\t\"name\": \"April\",\n\t\t\"code\": \"april\"\n\t},\n\t{\n\t\t\"name\": \"Malj\",\n\t\t\"code\": \"malj\"\n\t},\n\t{\n\t\t\"name\": \"Novelia\",\n\t\t\"code\": \"novelia\"\n\t},\n\t{\n\t\t\"name\": \"Generali\",\n\t\t\"code\": \"generali\"\n\t},\n\t{\n\t\t\"name\": \"Axa\",\n\t\t\"code\": \"axa\"\n\t}\n]",
+  "topRow": 0,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "yvy818kb5i",
+  "widgetName": "SelectPartner"
+}

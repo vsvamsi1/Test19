@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "687618c41fcbb25154cc9bcd_11c08a79-ab79-4d31-aea7-33bcdd267b52",
+  "id": "Modify Options_CreatePartnerManager",
+  "unpublishedCollection": {
+    "name": "CreatePartnerManager",
+    "pageId": "Modify Options",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "partnerList",
+        "value": "[]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "gitSyncId": "687618c41fcbb25154cc9bcd_46eef0cf-e268-4dc1-b343-c2a287a0c26e",
+  "id": "Modify Options_DataFormater",
+  "unpublishedCollection": {
+    "name": "DataFormater",
+    "pageId": "Modify Options",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "categories",
+        "value": "[]"
+      },
+      {
+        "name": "openedCategoryLabel",
+        "value": "\"\""
+      },
+      {
+        "name": "openedCategoryId",
+        "value": "-1"
+      },
+      {
+        "name": "categoryPartnerList",
+        "value": "[]"
+      },
+      {
+        "name": "optionsCategoriesListForSelect",
+        "value": "[]"
+      },
+      {
+        "name": "openedOptionsCategories",
+        "value": "[]"
+      },
+      {
+        "name": "openedOptions",
+        "value": "[]"
+      }
+    ]
+  }
+}

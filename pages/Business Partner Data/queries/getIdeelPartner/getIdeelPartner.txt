@@ -1,0 +1,13 @@
+query getIdeelPartner($id: String!) {
+    getIdeelPartner(ideelPartnerId: $id) {
+      id
+      title
+      logoLabel
+      referralCode
+      leftTraitText
+      rightTraitText
+      referralCodeLabel
+      ownerName
+		  status
+    }
+  }

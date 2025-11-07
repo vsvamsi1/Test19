@@ -1,0 +1,9 @@
+query isContractOptionsOffersValid($contractOptionsInput: ContractOptionsOffersInput!) {
+  isContractOptionsOffersValid(contractOptionsInput: $contractOptionsInput) {
+    valid
+  	errors {
+			path
+			message
+		}
+  }
+}

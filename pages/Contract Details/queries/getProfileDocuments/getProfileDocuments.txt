@@ -1,0 +1,15 @@
+query GetProfileDocuments(
+  $userId: String!,
+  $procedureId: String!
+) {
+  identityRecto: generateDownloadUrlDocumentByLabel(
+    userId: $userId,
+    procedureId: $procedureId,
+    label: "IDENTITY_RECTO"
+  )
+  identityVerso: generateDownloadUrlDocumentByLabel(
+    userId: $userId,
+    procedureId: $procedureId,
+    label: "IDENTITY_VERSO"
+  )
+}

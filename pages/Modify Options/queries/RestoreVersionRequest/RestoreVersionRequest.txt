@@ -1,0 +1,3 @@
+mutation restoreContractOptionsVersion($version: String!) {
+  restoreContractOptionsVersion(version: $version)
+}

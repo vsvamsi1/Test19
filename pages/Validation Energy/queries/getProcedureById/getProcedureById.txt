@@ -1,0 +1,58 @@
+query getProcedureById($procedureId: String!){
+	getProcedureById(procedureId: $procedureId) {
+	  id
+		createdAt
+		updatedAt
+		recurrentSubscriptionId
+		type
+		currentState 
+		endState 
+		category
+		askForStaffAction
+		askForStaffAt
+		currentStepId
+		salesOwnerEmail
+		user {
+			id
+			notes {
+				content
+				author
+				date
+			}
+		}
+		recurrentSubscription {
+			id
+			createdAt
+			updatedAt
+			userId
+			subCategory  
+			{label
+			name}
+			
+			partner {
+				id
+				name
+				label
+				categoryId
+				mainColor
+				imageSource
+				}
+			state 
+			optimizationState
+			active
+			muted
+			mutedUntil
+			ideelManaged
+			addedBy 
+			addedByUserId
+			partnerLabel
+			price
+			withCommitment
+			periodicity
+		}
+			
+			
+		
+	}
+}
+	

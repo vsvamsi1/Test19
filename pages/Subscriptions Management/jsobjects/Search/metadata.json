@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "67ad0c9604b1af47acc37b59_76a3fe81-475a-4e51-9faf-ceccaa7b7130",
+  "id": "Subscriptions Management_Search",
+  "unpublishedCollection": {
+    "name": "Search",
+    "pageId": "Subscriptions Management",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "defaultStepIds",
+        "value": "[2, 3]"
+      },
+      {
+        "name": "isLoading",
+        "value": "getProcedureBySalesOwner.isLoading || getAllOptimizationByStepAndCat.isLoading"
+      }
+    ]
+  }
+}

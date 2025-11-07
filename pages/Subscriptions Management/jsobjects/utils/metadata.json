@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "67ad0c9604b1af47acc37b59_edf42cf0-7944-44ba-a85c-ab29fd7e8915",
+  "id": "Subscriptions Management_utils",
+  "unpublishedCollection": {
+    "name": "utils",
+    "pageId": "Subscriptions Management",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "ratio",
+        "value": "{\n  \"WEEKLY\": 4,\n  \"EVERY_2_WEEKS\": 2,\n  \"MONTHLY\": 1,\n  \"EVERY_2_MONTHS\": 1 / 2,\n  \"EVERY_3_MONTHS\": 1 / 3,\n  \"EVERY_6_MONTHS\": 1 / 6,\n  \"EVERY_7_MONTHS\": 1 / 7,\n  \"EVERY_9_MONTHS\": 1 / 9,\n  \"YEARLY\": 1 / 12,\n  \"EVERY_2_YEARS\": 1 / 24\n}"
+      },
+      {
+        "name": "procedureCategories",
+        "value": "[{\n  \"code\": \"assurance_credit\",\n  \"name\": \"Assurance de Prêt\"\n}, {\n  \"code\": \"assurance_sante_et_prevoyance\",\n  \"name\": \"Assurance Santé\"\n}, {\n  \"code\": \"assurance_auto\",\n  \"name\": \"Assurance Auto\"\n}, {\n  \"code\": \"assurance_deux_roues\",\n  \"name\": \"Assurance Deux Roues\"\n}, {\n  \"code\": \"assurance_habitation\",\n  \"name\": \"Assurance Habitation\"\n}, {\n  \"code\": \"telephone\",\n  \"name\": \"Forfait mobile\"\n}, {\n  \"code\": \"internet\",\n  \"name\": \"Forfait internet\"\n}, {\n  \"code\": \"telephone_et_internet\",\n  \"name\": \"Forfait mobile et internet\"\n}, {\n  \"code\": \"gaz\",\n  \"name\": \"Contrat Gaz\"\n}, {\n  \"code\": \"electricite\",\n  \"name\": \"Contrat Electricité\"\n}, {\n  \"code\": \"electricite_et_gaz\",\n  \"name\": \"Electricité et gaz\"\n}, {\n  \"code\": \"assurance_rc_professionelle\",\n  \"name\": \"Assurance RC Professionelle\"\n}, {\n  \"code\": \"assurance_mutuelle_entreprise\",\n  \"name\": \"Assurance Mutuelle d'Entreprise\"\n}, {\n  \"code\": \"assurance_prevoyance_collective\",\n  \"name\": \"Assurance Prévoyance Collective\"\n}, {\n  \"code\": \"assurance_decennale_do\",\n  \"name\": \"Assurance Décennale / DO\"\n}, {\n  \"code\": \"assurance_cybersecurite\",\n  \"name\": \"Assurance Cybersécurité\"\n}, {\n  \"code\": \"assurance_vehicules_flotte_auto\",\n  \"name\": \"Assurance Véhicules & Flotte Auto\"\n}, {\n  \"code\": \"assurance_multirisque_locaux\",\n  \"name\": \"Assurance Multirisque Locaux\"\n}, {\n  \"code\": \"assurance_prevoyance_individuelle\",\n  \"name\": \"Assurance Prévoyance Individuelle\"\n}, {\n  \"code\": \"assurance_autres_risques\",\n  \"name\": \"Assurance Autres Risques\"\n}]"
+      }
+    ]
+  }
+}

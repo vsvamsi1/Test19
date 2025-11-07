@@ -1,0 +1,70 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 28,
+  "boxShadow": "none",
+  "buttonColor": "#2e6fc1",
+  "buttonVariant": "PRIMARY",
+  "disabledWhenInvalid": false,
+  "displayName": "Button",
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "isDisabled"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "isDisabled"
+    },
+    {
+      "key": "onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "hideCard": false,
+  "iconSVG": "/static/media/icon.05d209fafeb13a8569e3b4e97069d9ee.svg",
+  "isDefaultClickDisabled": true,
+  "isDeprecated": false,
+  "isDisabled": "{{!Signe_Checkbox1.isChecked ||\n!Permis_de_conduire_Checkbox1.isChecked ||\n!Releve_info_Checkbox1.isChecked ||\n!Carte_grise_Checkbox1.isChecked ||\nJSObject1.requiredDocs[\"contrat_signé\"]|| JSObject1.requiredDocs[\"carte_grise\"]|| JSObject1.requiredDocs[\"permis_de_conduire\"]|| JSObject1.requiredDocs[\"relevé_d_information\"]|| JSObject1.validation}}",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "kou945yt6t",
+  "leftColumn": 48,
+  "minWidth": 120,
+  "mobileBottomRow": 27,
+  "mobileLeftColumn": 18,
+  "mobileRightColumn": 34,
+  "mobileTopRow": 23,
+  "onClick": "{{JSObject1.requiredDocs.contrat_signé = true; \nJSObject1.requiredDocs.carte_grise = true;\nJSObject1.requiredDocs.permis_de_conduire = true;\nJSObject1.requiredDocs.relevé_d_information = true\n}}",
+  "originalBottomRow": 24,
+  "originalTopRow": 18,
+  "parentColumnSpace": 5.31468403339386,
+  "parentId": "z4dre9mutb",
+  "parentRowSpace": 10,
+  "placement": "CENTER",
+  "recaptchaType": "V3",
+  "renderMode": "CANVAS",
+  "resetFormOnClick": false,
+  "responsiveBehavior": "hug",
+  "rightColumn": 63,
+  "searchTags": [
+    "click",
+    "submit"
+  ],
+  "tags": [
+    "Buttons"
+  ],
+  "text": "Valider la Checklist",
+  "topRow": 23,
+  "type": "BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "wvnq847fob",
+  "widgetName": "Signe_Button"
+}

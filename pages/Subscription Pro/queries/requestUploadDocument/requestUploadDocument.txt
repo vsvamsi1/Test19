@@ -1,0 +1,3 @@
+mutation requestUploadDocument ($input: RequestUploadDocumentInput!) {
+	requestUploadDocument(input: $input)
+}

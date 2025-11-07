@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "687618c41fcbb25154cc9bcd_534b9299-b861-4280-ab94-86381af461c3",
+  "id": "Modify Options_AddOptionModalManager",
+  "unpublishedCollection": {
+    "name": "AddOptionModalManager",
+    "pageId": "Modify Options",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "formatedOptions",
+        "value": "null"
+      }
+    ]
+  }
+}

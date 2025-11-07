@@ -1,0 +1,72 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 20,
+  "boxShadow": "none",
+  "defaultOptionValue": "{{ ((options, serverSideFiltering) => ( getProcedureDetails.data.data.getProcedureDetails.questionList.filter(e => e.questionLabel === \"usage_car_insurance\")?.[0]?.pickedAnswer || \"\"))(Select_usage.options, Select_usage.serverSideFiltering) }}",
+  "displayName": "Select",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "defaultOptionValue"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "hideCard": false,
+  "iconSVG": "/static/media/icon.a7b19dc8b31d68fcff57f1d2c0084a18.svg",
+  "isDeprecated": false,
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "wyhms604z1",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "Quel est l'usage de votre véhicule ?",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 3,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 15,
+  "mobileLeftColumn": 3,
+  "mobileRightColumn": 23,
+  "mobileTopRow": 8,
+  "optionLabel": "name",
+  "optionValue": "code",
+  "parentColumnSpace": 10.53125,
+  "parentId": "3qjgzarw7k",
+  "parentRowSpace": 10,
+  "placeholderText": "Select option",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 62,
+  "searchTags": [
+    "dropdown"
+  ],
+  "serverSideFiltering": false,
+  "sourceData": "[\n  {\n    \"name\": \"Privé\",\n    \"code\": \"prive\"\n  },\n  {\n    \"name\": \"Privé et trajets vers le lieu de travail\",\n    \"code\": \"prive_et_trajets_vers_le_lieu_de_travail\"\n  },\n  {\n    \"name\": \"Privé et professionnel\",\n    \"code\": \"prive_et_professionnel\"\n  },\n  {\n    \"name\": \"Autre\",\n    \"code\": \"autre\"\n  }\n]",
+  "tags": [
+    "Suggested",
+    "Select"
+  ],
+  "topRow": 13,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "11ss1yg45u",
+  "widgetName": "Select_usage"
+}

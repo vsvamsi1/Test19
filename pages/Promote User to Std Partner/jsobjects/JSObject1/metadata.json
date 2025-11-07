@@ -1,0 +1,20 @@
+{
+  "gitSyncId": "65a6ac3f671c3345d0868803_65c430f21242fd0a336580af",
+  "id": "Promote User to Std Partner_JSObject1",
+  "unpublishedCollection": {
+    "name": "JSObject1",
+    "pageId": "Promote User to Std Partner",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "myVar1",
+        "value": "[]"
+      },
+      {
+        "name": "myVar2",
+        "value": "{}"
+      }
+    ]
+  }
+}

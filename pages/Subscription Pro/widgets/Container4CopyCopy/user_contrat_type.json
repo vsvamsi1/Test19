@@ -1,0 +1,81 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 11,
+  "boxShadow": "none",
+  "defaultOptionValue": "{{ ((options, serverSideFiltering) => (  getProcedureById.data.data.getProcedureById.recurrentSubscription.subCategory.name\n))(user_contrat_type.options, user_contrat_type.serverSideFiltering) }}",
+  "displayName": "Select",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "defaultOptionValue"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "hideCard": false,
+  "iconSVG": "/static/media/icon.a62f1265827a5af78966a733a05697db.svg",
+  "isDeprecated": false,
+  "isDisabled": true,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": true,
+  "isVisible": false,
+  "key": "bz8beqqxf0",
+  "labelAlignment": "left",
+  "labelPosition": "Left",
+  "labelText": "Type de contrat",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 0,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 22,
+  "mobileLeftColumn": 42,
+  "mobileRightColumn": 62,
+  "mobileTopRow": 15,
+  "needsErrorInfo": false,
+  "onCanvasUI": {
+    "disableParentSelection": false,
+    "focusBGCSSVar": "--on-canvas-ui-widget-focus",
+    "focusColorCSSVar": "--on-canvas-ui-widget-selection",
+    "selectionBGCSSVar": "--on-canvas-ui-widget-selection",
+    "selectionColorCSSVar": "--on-canvas-ui-widget-focus"
+  },
+  "optionLabel": "name",
+  "optionValue": "code",
+  "parentColumnSpace": 16.69482421875,
+  "parentId": "580w3tglzi",
+  "parentRowSpace": 10,
+  "placeholderText": "Select option",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 63,
+  "searchTags": [
+    "dropdown"
+  ],
+  "serverSideFiltering": false,
+  "sourceData": "[\n  {\n    \"name\": \"Assurance RC Professionelle\",\n    \"code\": \"Assurance RC Professionelle\"\n  },\n\t {\n    \"name\": \"Assurance Mutuelle d'Entreprise\",\n    \"code\": \"Assurance Mutuelle d'Entreprise\"\n  },\n\t {\n    \"name\": \"Assurance Prévoyance Collective\",\n    \"code\": \"Assurance Prévoyance Collective\"\n  },\n\t{\n    \"name\": \"Assurance Décennale / DO\",\n    \"code\": \"Assurance Décennale / DO\"\n  },\n\t{\n    \"name\": \"Assurance Cybersécurité\",\n    \"code\": \"Assurance Cybersécurité\"\n  },\n\t{\n    \"name\": \"Assurance Véhicules & Flotte Auto\",\n    \"code\": \"Assurance Véhicules & Flotte Auto\"\n  },\n\t{\n    \"name\": \"Assurance Multirisque Locaux\",\n    \"code\": \"Assurance Multirisque Locaux\"\n  },\n\t{\n    \"name\": \"Assurance Autres Risques\",\n    \"code\": \"Assurance Autres Risques\"\n  }\n]",
+  "tags": [
+    "Suggested",
+    "Select"
+  ],
+  "thumbnailSVG": "/static/media/thumbnail.9aef24cb159e9c6e4d0f1d7ca4fb0c79.svg",
+  "topRow": 6,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "nqeb575ocr",
+  "widgetName": "user_contrat_type"
+}

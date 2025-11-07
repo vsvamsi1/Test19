@@ -1,0 +1,73 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 90,
+  "boxShadow": "none",
+  "defaultOptionValue": "{{ ((options, serverSideFiltering) => ( getProcedureDetails.data.data.getProcedureDetails.questionList.filter(e => e.questionLabel === \"incidents_car_insurance\")[0].pickedAnswer))(Select_incidents.options, Select_incidents.serverSideFiltering) }}",
+  "displayName": "Select",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "defaultOptionValue"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "hideCard": false,
+  "iconSVG": "/static/media/icon.a7b19dc8b31d68fcff57f1d2c0084a18.svg",
+  "isDeprecated": false,
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": false,
+  "isVisible": true,
+  "key": "aoodc8p7u0",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "Avez-vous eu un des incidents suivants dans les 5 dernières années avec votre véhicule ?",
+  "labelTextSize": "0.875rem",
+  "labelTooltip": "",
+  "labelWidth": 5,
+  "leftColumn": 3,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 24,
+  "mobileLeftColumn": 3,
+  "mobileRightColumn": 23,
+  "mobileTopRow": 17,
+  "optionLabel": "name",
+  "optionValue": "code",
+  "parentColumnSpace": 6.9375,
+  "parentId": "3qjgzarw7k",
+  "parentRowSpace": 10,
+  "placeholderText": "",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 64,
+  "searchTags": [
+    "dropdown"
+  ],
+  "serverSideFiltering": false,
+  "sourceData": "[\n  {\n    \"name\": \"aucun\",\n    \"code\": \"aucun\"\n  },\n  {\n    \"name\": \"Infraction à l'alcoolémie\",\n    \"code\": \"Infraction à l'alcoolémie\"\n  },\n  {\n    \"name\": \"Usage de stupéfiant\",\n    \"code\": \"Usage de stupéfiant\"\n  },\n  {\n    \"name\": \"Permis annulé ou suspendu\",\n    \"code\": \"Permis annulé ou suspendu\"\n  },\n  {\n    \"name\": \"Défaut de points\",\n    \"code\": \"Défaut de points\"\n  },\n  {\n    \"name\": \"Délit de fuite\",\n    \"code\": \"Délit de fuite\"\n  }\n]",
+  "tags": [
+    "Suggested",
+    "Select"
+  ],
+  "topRow": 83,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "xttwuzi6mi",
+  "widgetName": "Select_incidents"
+}

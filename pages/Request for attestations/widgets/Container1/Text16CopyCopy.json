@@ -1,0 +1,39 @@
+{
+  "borderRadius": "0px",
+  "bottomRow": 133,
+  "boxShadow": "none",
+  "dynamicBindingPathList": [
+    {
+      "key": "fontFamily"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "fontSize"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "fontFamily": "{{appsmith.theme.fontFamily.appFont}}",
+  "fontSize": "1.5rem",
+  "fontStyle": "BOLD",
+  "isLoading": false,
+  "isVisible": "true",
+  "labelTextSize": "0.875rem",
+  "leftColumn": 1,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "overflow": "NONE",
+  "parentColumnSpace": 11.78515625,
+  "parentId": "59rw5mx0bq",
+  "parentRowSpace": 10,
+  "rightColumn": 63,
+  "text": "Contrats clôturé",
+  "textAlign": "LEFT",
+  "textColor": "#596d7b",
+  "topRow": 129,
+  "type": "TEXT_WIDGET",
+  "version": 1,
+  "widgetId": "p3fjd09jj5",
+  "widgetName": "Text16CopyCopy"
+}

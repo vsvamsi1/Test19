@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "687618c41fcbb25154cc9bcd_ba6aaab3-a6c7-42a4-932b-e821126dbef6",
+  "id": "Modify Options_RemoveOptionModalManager",
+  "unpublishedCollection": {
+    "name": "RemoveOptionModalManager",
+    "pageId": "Modify Options",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "formatedOptions",
+        "value": "null"
+      }
+    ]
+  }
+}

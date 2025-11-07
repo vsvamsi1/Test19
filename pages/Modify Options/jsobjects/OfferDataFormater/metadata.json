@@ -1,0 +1,48 @@
+{
+  "gitSyncId": "687618c41fcbb25154cc9bcd_ce3aaa6b-49c6-40f7-b112-25cebaac9faa",
+  "id": "Modify Options_OfferDataFormater",
+  "unpublishedCollection": {
+    "name": "OfferDataFormater",
+    "pageId": "Modify Options",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "selectedPartnerOffersLabel",
+        "value": "null"
+      },
+      {
+        "name": "selectedPartnerLabel",
+        "value": "\"\""
+      },
+      {
+        "name": "selectedOfferLabel",
+        "value": "\"\""
+      },
+      {
+        "name": "selectedOfferData",
+        "value": "null"
+      },
+      {
+        "name": "formatedRatings",
+        "value": "[]"
+      },
+      {
+        "name": "excludedOptions",
+        "value": "[]"
+      },
+      {
+        "name": "isLoadingOffer",
+        "value": "false"
+      },
+      {
+        "name": "errorWhileLoadingOffer",
+        "value": "false"
+      },
+      {
+        "name": "noDataInOffer",
+        "value": "false"
+      }
+    ]
+  }
+}

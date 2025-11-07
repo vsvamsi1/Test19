@@ -1,0 +1,15 @@
+query getPaginatedOffers($page: Float!, $limit: Float!, $partner: String, $categories: [String!]) {
+  getPaginatedOffers(page: $page, limit: $limit, partner: $partner, categories: $categories) {
+    id
+    state
+    partner
+    createdAt
+    name
+    procedure {
+      category
+    }
+		offerRun {
+      id
+    }
+  }
+}

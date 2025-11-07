@@ -1,0 +1,8 @@
+query getAllAmbassadors {
+	getAllAmbassadors {
+		id
+    ownerName
+		ownerEmail
+		referralCode
+	}
+}

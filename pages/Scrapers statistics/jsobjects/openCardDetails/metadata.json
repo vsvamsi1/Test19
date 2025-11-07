@@ -1,0 +1,32 @@
+{
+  "gitSyncId": "681b2c8c109b742e1edb8975_f9cd2a59-617c-4ea6-93e1-2c8f76f38e28",
+  "id": "Scrapers statistics_openCardDetails",
+  "unpublishedCollection": {
+    "name": "openCardDetails",
+    "pageId": "Scrapers statistics",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "partner",
+        "value": "null"
+      },
+      {
+        "name": "status",
+        "value": "null"
+      },
+      {
+        "name": "offers",
+        "value": "null"
+      },
+      {
+        "name": "numberOfRun",
+        "value": "null"
+      },
+      {
+        "name": "numberOfSuccess",
+        "value": "null"
+      }
+    ]
+  }
+}

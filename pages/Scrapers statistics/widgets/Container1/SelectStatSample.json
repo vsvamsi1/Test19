@@ -1,0 +1,64 @@
+{
+  "accentColor": "{{appsmith.theme.colors.primaryColor}}",
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 23,
+  "boxShadow": "none",
+  "defaultOptionValue": "5",
+  "dynamicBindingPathList": [
+    {
+      "key": "accentColor"
+    },
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicPropertyPathList": [
+    {
+      "key": "sourceData"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onOptionChange"
+    }
+  ],
+  "isDisabled": false,
+  "isFilterable": true,
+  "isLoading": false,
+  "isRequired": true,
+  "isVisible": true,
+  "key": "q2ifjnkwi4",
+  "labelAlignment": "left",
+  "labelPosition": "Top",
+  "labelText": "Stats Sample",
+  "labelTextSize": "0.875rem",
+  "labelWidth": 5,
+  "leftColumn": 56,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "minWidth": 450,
+  "mobileBottomRow": 8,
+  "mobileLeftColumn": 42,
+  "mobileRightColumn": 62,
+  "mobileTopRow": 1,
+  "needsErrorInfo": false,
+  "onOptionChange": "",
+  "optionLabel": "name",
+  "optionValue": "code",
+  "parentColumnSpace": 19.244140625,
+  "parentId": "y43v0z1u5d",
+  "parentRowSpace": 10,
+  "placeholderText": "Select option",
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "fill",
+  "rightColumn": 64,
+  "serverSideFiltering": false,
+  "sourceData": "[\n  {\n    \"name\": \"1\",\n    \"code\": \"1\"\n  },\n  {\n    \"name\": \"2\",\n    \"code\": \"2\"\n  },\n  {\n    \"name\": \"3\",\n    \"code\": \"3\"\n  },\n  {\n    \"name\": \"4\",\n    \"code\": \"4\"\n  },\n  {\n    \"name\": \"5\",\n    \"code\": \"5\"\n  },\n  {\n    \"name\": \"6\",\n    \"code\": \"6\"\n  },\n  {\n    \"name\": \"7\",\n    \"code\": \"7\"\n  },\n  {\n    \"name\": \"8\",\n    \"code\": \"8\"\n  },\n  {\n    \"name\": \"9\",\n    \"code\": \"9\"\n  },\n  {\n    \"name\": \"10\",\n    \"code\": \"10\"\n  }\n]",
+  "topRow": 16,
+  "type": "SELECT_WIDGET",
+  "version": 1,
+  "widgetId": "9m3ukpypyq",
+  "widgetName": "SelectStatSample"
+}

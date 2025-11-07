@@ -1,0 +1,39 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 7,
+  "boxShadow": "none",
+  "defaultImage": "https://i.postimg.cc/Yq9pcpYR/Group-2650-1.png",
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicTriggerPathList": [],
+  "enableDownload": false,
+  "enableRotation": false,
+  "flexVerticalAlignment": "start",
+  "image": "",
+  "imageShape": "RECTANGLE",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "w3mztpjvij",
+  "leftColumn": 0,
+  "maxZoomLevel": 1,
+  "mobileBottomRow": 63,
+  "mobileLeftColumn": 18,
+  "mobileRightColumn": 30,
+  "mobileTopRow": 51,
+  "needsErrorInfo": false,
+  "objectFit": "cover",
+  "parentColumnSpace": 18.642578125,
+  "parentId": "01ame8g5vt",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 21,
+  "topRow": 0,
+  "type": "IMAGE_WIDGET",
+  "version": 1,
+  "widgetId": "m9qw9b1nxr",
+  "widgetName": "Image1Copy2Copy"
+}

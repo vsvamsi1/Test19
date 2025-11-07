@@ -1,0 +1,57 @@
+{
+  "animateLoading": true,
+  "borderRadius": "1.5rem",
+  "bottomRow": 6,
+  "boxShadow": "none",
+  "buttonColor": "#166534",
+  "displayName": "Icon Button",
+  "dynamicBindingPathList": [
+    {
+      "key": "isDisabled"
+    },
+    {
+      "key": "iconName"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "isDisabled"
+    },
+    {
+      "key": "onClick"
+    },
+    {
+      "key": "iconName"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "hideCard": false,
+  "iconName": "{{Actions.searchLoading ? \"time\" : \"search\"}}",
+  "iconSVG": "/static/media/icon.1a0c634ac75f9fa6b6ae7a8df882a3ba.svg",
+  "isDeprecated": false,
+  "isDisabled": "{{!userByEmailInput.isValid || !userByEmailInput.inputText || Actions.searchLoading}}",
+  "isLoading": false,
+  "isVisible": true,
+  "key": "q5r901e2m5",
+  "leftColumn": 54,
+  "onClick": "{{Actions.searchUserByEmail(userByEmailInput.text)}}",
+  "parentColumnSpace": 14.037109375,
+  "parentId": "byqj4s711y",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 59,
+  "searchTags": [
+    "click",
+    "submit"
+  ],
+  "tooltip": "Rechercher",
+  "topRow": 1,
+  "type": "ICON_BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "h4e5u2y0fw",
+  "widgetName": "validateSearchInputButton"
+}

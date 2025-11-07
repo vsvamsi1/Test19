@@ -1,0 +1,3 @@
+mutation saveContractOptionsOffers($contractOptionsInput: ContractOptionsOffersInput!) {
+  saveContractOptionsOffers(contractOptionsInput: $contractOptionsInput)
+}

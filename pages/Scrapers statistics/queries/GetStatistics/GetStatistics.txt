@@ -1,0 +1,23 @@
+query getAllPotentialOfferStatistics($partnerCategories: [PartnerCategoriesInput!]!, $sample: Float!) {
+	getAllPotentialOfferStatistics(partnerCategories: $partnerCategories, sample: $sample) {
+    category
+    statistics {
+			numberOfRun
+			numberOfSuccess
+      partner
+  		status
+    		offers {
+      	id
+    		state
+    		partner
+    		createdAt
+    		name
+				runId
+				data
+				offerRun {
+          data
+        }
+	    }
+    }
+  }
+}

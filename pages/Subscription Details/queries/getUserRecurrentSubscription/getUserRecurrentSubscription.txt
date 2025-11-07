@@ -1,0 +1,30 @@
+query getUserRecurrentSubscriptionById($recurrentSubscriptionId:String!,$userId: String!) {
+  getUserRecurrentSubscriptionById(recurrentSubscriptionId:$recurrentSubscriptionId,userId : $userId) {
+    userId
+		actions {
+			partnerAddress {
+			name
+			postalCode
+			city
+			addressLine1
+			addressLine2
+		}
+		}
+    price
+		subCategory {
+				name
+				label
+			}
+		optimizationState
+		partner {
+			name
+			imageSource
+			mainColor
+		}
+    active
+		withCommitment
+		periodicity
+		nextPaymentDate
+		
+  }
+}

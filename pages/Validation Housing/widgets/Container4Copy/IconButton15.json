@@ -1,0 +1,49 @@
+{
+  "animateLoading": true,
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "bottomRow": 40,
+  "boxShadow": "none",
+  "buttonColor": "#71717a",
+  "buttonVariant": "PRIMARY",
+  "dynamicBindingPathList": [
+    {
+      "key": "borderRadius"
+    }
+  ],
+  "dynamicPropertyPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "dynamicTriggerPathList": [
+    {
+      "key": "onClick"
+    }
+  ],
+  "iconName": "document",
+  "isDisabled": false,
+  "isLoading": false,
+  "isVisible": true,
+  "key": "iffup55j83",
+  "leftColumn": 59,
+  "minWidth": 50,
+  "mobileBottomRow": 44,
+  "mobileLeftColumn": 32,
+  "mobileRightColumn": 36,
+  "mobileTopRow": 40,
+  "needsErrorInfo": false,
+  "onClick": "{{copyToClipboard(iban_text.text).then(() => showAlert('Text copied to clipboard!', 'success')).catch((err) => showAlert('Failed to copy text.', 'error'));}}",
+  "originalBottomRow": 49,
+  "originalTopRow": 45,
+  "parentColumnSpace": 7.87725567817688,
+  "parentId": "2h8vy9z4m7",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "responsiveBehavior": "hug",
+  "rightColumn": 63,
+  "topRow": 36,
+  "type": "ICON_BUTTON_WIDGET",
+  "version": 1,
+  "widgetId": "zsh48v5ew6",
+  "widgetName": "IconButton15"
+}

@@ -1,0 +1,16 @@
+{
+  "gitSyncId": "687618c41fcbb25154cc9bcd_e56b3e0c-d71e-4f69-8de0-3908db2fe15c",
+  "id": "Modify Options_CategoryManager",
+  "unpublishedCollection": {
+    "name": "CategoryManager",
+    "pageId": "Modify Options",
+    "pluginId": "js-plugin",
+    "pluginType": "JS",
+    "variables": [
+      {
+        "name": "selectedCategory",
+        "value": "null"
+      }
+    ]
+  }
+}

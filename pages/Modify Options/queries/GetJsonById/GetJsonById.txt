@@ -1,0 +1,5 @@
+query getContractOptionsByVersion($version: String!) {
+  getContractOptionsByVersion(version: $version) {
+    contractOptionsOffers
+  }
+}

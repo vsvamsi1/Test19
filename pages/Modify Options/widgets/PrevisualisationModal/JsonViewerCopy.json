@@ -1,0 +1,78 @@
+{
+  "backgroundColor": "#FFFFFF",
+  "borderColor": "#E0DEDE",
+  "borderRadius": "{{appsmith.theme.borderRadius.appBorderRadius}}",
+  "borderWidth": "1",
+  "bottomRow": 66,
+  "boxShadow": "{{appsmith.theme.boxShadow.appBoxShadow}}",
+  "defaultModel": "{{GetJsonById.data.data.getContractOptionsByVersion.contractOptionsOffers}}",
+  "dynamicBindingPathList": [
+    {
+      "key": "theme"
+    },
+    {
+      "key": "borderRadius"
+    },
+    {
+      "key": "boxShadow"
+    },
+    {
+      "key": "defaultModel"
+    }
+  ],
+  "dynamicHeight": "FIXED",
+  "dynamicTriggerPathList": [
+    {
+      "key": "onResetClick"
+    },
+    {
+      "key": "saveJson"
+    },
+    {
+      "key": "invalidJson"
+    }
+  ],
+  "events": [
+    "onResetClick",
+    "saveJson",
+    "invalidJson"
+  ],
+  "invalidJson": "{{showAlert('Impossible de sauvegarder, le JSON est invalide !', 'info');}}",
+  "isCanvas": false,
+  "isLoading": false,
+  "isSearchWildcard": true,
+  "isVisible": true,
+  "key": "1tp6jldg88",
+  "leftColumn": 0,
+  "maxDynamicHeight": 9000,
+  "minDynamicHeight": 4,
+  "mobileBottomRow": 36,
+  "mobileLeftColumn": 1,
+  "mobileRightColumn": 24,
+  "mobileTopRow": 6,
+  "needsErrorInfo": false,
+  "onResetClick": "{{showAlert('Successfully reset!!', '');}}",
+  "parentColumnSpace": 20.5322265625,
+  "parentId": "yvnva6dajj",
+  "parentRowSpace": 10,
+  "renderMode": "CANVAS",
+  "rightColumn": 63,
+  "saveJson": "{{JsonObject.saveTextJson(json);}}",
+  "shouldScrollContents": true,
+  "srcDoc": {
+    "css": "* {\n  margin: 0;\n  padding: 0;\n}\n\n.app {\n  height: calc(var(--appsmith-ui-height) * 1px);\n  width: calc(var(--appsmith-ui-width) * 1px);\n}\n\n.top-button {\n  background-color: #3883fa;\n  width: 100%;\n  height: 3%;\n  display: flex;\n  align-items: center;\n  justify-content: center;\n  color: white;\n  user-select: none;\n}\n\n.top-button:hover {\n  background-color: #4577c6;\n}",
+    "html": "<html>\n\t<head>\n\t\t<link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/jsoneditor/10.2.0/jsoneditor.css\" integrity=\"sha512-iOFdnlwX6UGb55bU5DL0tjWkS/+9jxRxw2KiRzyHMZARASUSwm0nEXBcdqsYni+t3UKJSK7vrwvlL8792/UMjQ==\" crossorigin=\"anonymous\" referrerpolicy=\"no-referrer\" />\n\t\t<script src=\"https://cdnjs.cloudflare.com/ajax/libs/jsoneditor/10.2.0/jsoneditor.min.js\" integrity=\"sha512-QL8qeB9ctAtMXXILiMcO83THPl+1UB2N8CBGSNexHL5AQ/PVl14364HO56l2Ct6P8UEKkOS3xkD28FPqPHshBQ==\" crossorigin=\"anonymous\" referrerpolicy=\"no-referrer\"></script>\n\t</head>\n\t<body>\n\t\t<div class=\"app\">\n\t\t\t<div id=\"jsoneditor\" style=\"width: 100%; height: 100%;\"></div>\n\t\t</div>\n\t</body>\n</html>",
+    "js": "appsmith.onReady(() => {\n  var container = document.getElementById(\"jsoneditor\");\n  var options = {\n    mode: 'code'\n  };\n  var editor = new JSONEditor(container, options);\n  editor.set(appsmith.model);\n  appsmith.onModelChange(() => {\n    editor.set(appsmith.model);\n  });\n});"
+  },
+  "theme": "{{appsmith.theme}}",
+  "topRow": 5,
+  "type": "CUSTOM_WIDGET",
+  "uncompiledSrcDoc": {
+    "css": "* {\n  margin: 0;\n  padding: 0;\n}\n\n.app {\n\theight: calc(var(--appsmith-ui-height) * 1px);\n\twidth: calc(var(--appsmith-ui-width) * 1px);\n}\n\n.top-button {\n\tbackground-color: #3883fa;\n\twidth: 100%;\n\theight: 3%;\n\tdisplay: flex;\n\talign-items: center;\n\tjustify-content: center;\n\tcolor: white;\n\tuser-select: none;\n}\n\n.top-button:hover {\n\tbackground-color: #4577c6;\n}",
+    "html": "<html>\n\t<head>\n\t\t<link rel=\"stylesheet\" href=\"https://cdnjs.cloudflare.com/ajax/libs/jsoneditor/10.2.0/jsoneditor.css\" integrity=\"sha512-iOFdnlwX6UGb55bU5DL0tjWkS/+9jxRxw2KiRzyHMZARASUSwm0nEXBcdqsYni+t3UKJSK7vrwvlL8792/UMjQ==\" crossorigin=\"anonymous\" referrerpolicy=\"no-referrer\" />\n\t\t<script src=\"https://cdnjs.cloudflare.com/ajax/libs/jsoneditor/10.2.0/jsoneditor.min.js\" integrity=\"sha512-QL8qeB9ctAtMXXILiMcO83THPl+1UB2N8CBGSNexHL5AQ/PVl14364HO56l2Ct6P8UEKkOS3xkD28FPqPHshBQ==\" crossorigin=\"anonymous\" referrerpolicy=\"no-referrer\"></script>\n\t</head>\n\t<body>\n\t\t<div class=\"app\">\n\t\t\t<div id=\"jsoneditor\" style=\"width: 100%; height: 100%;\"></div>\n\t\t</div>\n\t</body>\n</html>",
+    "js": "appsmith.onReady(() => {\n\tvar container = document.getElementById(\"jsoneditor\");\n\tvar options = {\n    mode: 'code'\n\t};\n\tvar editor = new JSONEditor(container, options);\n\t\t\n\teditor.set(appsmith.model);\n\t\n\tappsmith.onModelChange(() => {\n\t\teditor.set(appsmith.model);\n\t});\n});\n"
+  },
+  "version": 1,
+  "widgetId": "j9o6vb5fgd",
+  "widgetName": "JsonViewerCopy"
+}

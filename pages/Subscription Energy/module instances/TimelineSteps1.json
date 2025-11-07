@@ -1,0 +1,41 @@
+{
+  "gitSyncId": "67daf58d0ca7fb78d41c818a_ffdf90c2-dd15-4b0b-9abc-abb9738fc579",
+  "id": "Subscription Energy_TimelineSteps1",
+  "moduleUUID": "06381f0c-04ae-4da8-9739-087fd854a52d",
+  "packageUUID": "ff99cefa-0ad8-41aa-8cee-3b35555214ef",
+  "type": "UI_MODULE",
+  "unpublishedModuleInstance": {
+    "contextType": "PAGE",
+    "dynamicBindingPathList": [
+      {
+        "key": "endState"
+      },
+      {
+        "key": "stepId"
+      }
+    ],
+    "inputs": {
+      "endState": "{{getProcedureById.data.data.getProcedureById.endState}}",
+      "stepId": "{{getProcedureById.data.data.getProcedureById.currentStepId + 1}}"
+    },
+    "moduleInputs": {
+      "amsnpamjsb": {
+        "controlType": "INPUT_TEXT",
+        "defaultValue": "CA",
+        "id": "amsnpamjsb",
+        "label": "endState",
+        "propertyName": "inputs.endState"
+      },
+      "ptqqddxwpo": {
+        "controlType": "INPUT_TEXT",
+        "defaultValue": "4",
+        "id": "ptqqddxwpo",
+        "label": "stepId",
+        "propertyName": "inputs.stepId"
+      }
+    },
+    "name": "TimelineSteps1",
+    "pageId": "Subscription Energy",
+    "widgetId": "0vxi3yha2a"
+  }
+}
